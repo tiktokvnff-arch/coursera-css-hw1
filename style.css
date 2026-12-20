@@ -1,0 +1,59 @@
+/* Yêu cầu 3: Định kiểu cho thẻ body (font-family và font-size) */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #1a1a1a; /* Chữ màu xám đen đậm dễ đọc */
+  background-color: #ffffff;
+}
+
+/* Yêu cầu 4: Định kiểu cho thẻ header (màu nền) */
+header {
+  background-color: #e6f2ff; /* Xanh nhạt */
+  padding: 20px;
+}
+
+/* Yêu cầu 5: Định kiểu cho thẻ nav (màu nền) */
+nav {
+  background-color: #003366; /* Xanh dương đậm */
+  padding: 10px;
+}
+
+/* Đổi màu link trong thanh nav thành trắng để đảm bảo tương phản với nền xanh đậm */
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Yêu cầu 6: Định kiểu cho thẻ main (màu nền và font-size) */
+main {
+  background-color: #f9f9f9; /* Xám rất nhạt */
+  font-size: 18px;
+  padding: 20px;
+}
+
+/* Yêu cầu 7: Định kiểu cho thẻ footer (màu nền) */
+footer {
+  background-color: #333333; /* Xám tối */
+  color: #ffffff; /* Chữ trắng để dễ đọc trên nền tối */
+  padding: 15px;
+  text-align: center;
+}
+
+/* Yêu cầu 8: Định kiểu cho thẻ li (display và width) */
+li {
+  display: inline-block;
+  width: 25%;
+}
+
+/* Yêu cầu 9: Định kiểu cho thẻ h1 (text-align, font-family, color) */
+h1 {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #003366; /* Xanh dương đậm, tương phản tốt trên nền xanh nhạt */
+}
+
+/* Yêu cầu 10: Định kiểu cho thẻ p (line-height) */
+p {
+  line-height: 1.6;
+}
